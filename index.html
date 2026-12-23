@@ -7,7 +7,7 @@
   <!-- SEO Meta Tags -->
   <title>🐻 LuckyBear (Лаки Бир) - Официальное Зеркало | Вход, Слоты, Бонус 500% и Быстрые Выплаты</title>
   <meta name="description" content="🎰 Официальное зеркало LuckyBear (Лаки Бир) на luckybear-happy.site. Рабочий вход без блокировок. Играйте в Пиньяту, Anubis Wrath, Crazy Time. Бонус 500% + 200 FS, моментальные выплаты и лицензионные слоты.">
-  <meta name="keywords" content="lucky bear зеркало, лаки бир официальный сайт, luckybear вход, казино лаки бир, пиньята слот, анубис ярость, mines игра, crazy time, blackjack, рулетка, быстрые выплаты, промокод лаки бир">
+  <meta name="keywords" content="lucky bear зеркало, лаки бир официальный сайт, luckybear вход, казино лаки бир, пиньята слот, анубис ярость, mines игра, crazy time, blackjack, рулетка, быстрые выплаты, промокод лаки бир, aztec treasures, candy hole, стратегия мин, игровые автоматы">
   <meta name="robots" content="index, follow">
   <meta name="geo.region" content="RU">
   
@@ -324,6 +324,12 @@
       margin-bottom: 0.5rem;
     }
 
+    .game-desc {
+      font-size: 0.9rem;
+      color: #94a3b8;
+      margin-bottom: 1rem;
+    }
+
     .play-btn {
       display: inline-block;
       margin-top: 1rem;
@@ -338,6 +344,56 @@
 
     .play-btn:hover {
       background: var(--primary-color);
+    }
+
+    /* Providers Section */
+    .providers-section {
+      padding: 2rem 0;
+      background: #111827;
+      text-align: center;
+    }
+    
+    .provider-list {
+      display: flex;
+      justify-content: center;
+      gap: 2rem;
+      flex-wrap: wrap;
+      color: #64748b;
+      font-weight: 600;
+    }
+
+    /* Steps Section */
+    .steps-section {
+      padding: 4rem 0;
+      background: #0b0f19;
+    }
+    
+    .steps-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 2rem;
+      text-align: center;
+    }
+    
+    .step-number {
+      font-size: 3rem;
+      font-weight: 800;
+      color: var(--primary-color);
+      opacity: 0.5;
+    }
+
+    /* Reviews Section */
+    .reviews-section {
+      padding: 4rem 0;
+      background: #111827;
+    }
+    
+    .review-card {
+      background: var(--card-bg);
+      padding: 1.5rem;
+      border-radius: 10px;
+      margin-bottom: 1rem;
+      border-left: 4px solid var(--accent-color);
     }
 
     /* SEO Text Block */
@@ -510,6 +566,16 @@
             <td>Mines</td>
             <td style="color: var(--accent-color);">₽ 52,300</td>
           </tr>
+          <tr>
+            <td>Ivan***</td>
+            <td>Treasures of Aztec</td>
+            <td style="color: var(--accent-color);">₽ 41,200</td>
+          </tr>
+          <tr>
+            <td>Max***</td>
+            <td>Blackjack</td>
+            <td style="color: var(--accent-color);">₽ 35,000</td>
+          </tr>
         </tbody>
       </table>
     </div>
@@ -517,13 +583,14 @@
 
   <section class="games-section">
     <div class="container">
-      <h2 class="section-title">🔥 Популярные Игры</h2>
+      <h2 class="section-title">🔥 Популярные Игры и их Описание</h2>
       <div class="games-grid">
         
         <div class="game-card">
           <img src="images/anubis-wrath.jpg" alt="Anubis Wrath Slot" class="game-img" loading="lazy">
           <div class="game-info">
             <h3 class="game-title">Anubis Wrath</h3>
+            <p class="game-desc">Древнеегипетский слот с высоким RTP и функцией покупки бонуса.</p>
             <a href="https://megaplay333.xyz/5f7Aw7" class="play-btn">Играть</a>
           </div>
         </div>
@@ -532,6 +599,7 @@
           <img src="images/crazy-time.jpg" alt="Crazy Time Live" class="game-img" loading="lazy">
           <div class="game-info">
             <h3 class="game-title">Crazy Time</h3>
+            <p class="game-desc">Лучшее live-шоу от Evolution с множителями до x20000.</p>
             <a href="https://megaplay333.xyz/5f7Aw7" class="play-btn">Играть</a>
           </div>
         </div>
@@ -540,6 +608,7 @@
           <img src="images/mines.jpg" alt="Mines Game" class="game-img" loading="lazy">
           <div class="game-info">
             <h3 class="game-title">Mines</h3>
+            <p class="game-desc">Классическая игра на внимательность. Открывай ячейки и умножай ставку.</p>
             <a href="https://megaplay333.xyz/5f7Aw7" class="play-btn">Играть</a>
           </div>
         </div>
@@ -548,6 +617,7 @@
           <img src="images/treasures-of-aztec.jpg" alt="Treasures of Aztec" class="game-img" loading="lazy">
           <div class="game-info">
             <h3 class="game-title">Treasures of Aztec</h3>
+            <p class="game-desc">Поиск золота ацтеков с бесплатными вращениями и дикими символами.</p>
             <a href="https://megaplay333.xyz/5f7Aw7" class="play-btn">Играть</a>
           </div>
         </div>
@@ -556,6 +626,7 @@
           <img src="images/blackjack-first-person.jpg" alt="Blackjack" class="game-img" loading="lazy">
           <div class="game-info">
             <h3 class="game-title">Blackjack</h3>
+            <p class="game-desc">Карточная классика. Набери 21 очко и обыграй дилера.</p>
             <a href="https://megaplay333.xyz/5f7Aw7" class="play-btn">Играть</a>
           </div>
         </div>
@@ -564,6 +635,7 @@
           <img src="images/speed-roulette.jpg" alt="Speed Roulette" class="game-img" loading="lazy">
           <div class="game-info">
             <h3 class="game-title">Speed Roulette</h3>
+            <p class="game-desc">Быстрая рулетка для тех, кто не любит ждать. Раунд каждые 25 секунд.</p>
             <a href="https://megaplay333.xyz/5f7Aw7" class="play-btn">Играть</a>
           </div>
         </div>
@@ -572,6 +644,7 @@
           <img src="images/candy-hole.jpg" alt="Candy Hole" class="game-img" loading="lazy">
           <div class="game-info">
             <h3 class="game-title">Candy Hole</h3>
+            <p class="game-desc">Сладкий слот с каскадными выигрышами и растущими множителями.</p>
             <a href="https://megaplay333.xyz/5f7Aw7" class="play-btn">Играть</a>
           </div>
         </div>
@@ -580,10 +653,69 @@
           <img src="images/tower-rush.jpg" alt="Tower Rush" class="game-img" loading="lazy">
           <div class="game-info">
             <h3 class="game-title">Tower Rush</h3>
+            <p class="game-desc">Поднимайся по башне выше и забирай главный приз на вершине.</p>
             <a href="https://megaplay333.xyz/5f7Aw7" class="play-btn">Играть</a>
           </div>
         </div>
 
+      </div>
+    </div>
+  </section>
+
+  <section class="steps-section">
+    <div class="container">
+      <h2 class="section-title">📝 Как начать играть в LuckyBear?</h2>
+      <div class="steps-grid">
+        <div>
+          <div class="step-number">01</div>
+          <h3>Регистрация</h3>
+          <p>Нажмите кнопку "Вход" и создайте аккаунт за 1 минуту.</p>
+        </div>
+        <div>
+          <div class="step-number">02</div>
+          <h3>Депозит</h3>
+          <p>Пополните баланс любым удобным способом (карта, крипта).</p>
+        </div>
+        <div>
+          <div class="step-number">03</div>
+          <h3>Бонус</h3>
+          <p>Активируйте бонус 500% в личном кабинете.</p>
+        </div>
+        <div>
+          <div class="step-number">04</div>
+          <h3>Выигрыш</h3>
+          <p>Играйте в любимые слоты и выводите деньги мгновенно.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="providers-section">
+    <div class="container">
+      <h3 style="margin-bottom: 1.5rem; color: #64748b;">Мы работаем с лучшими провайдерами:</h3>
+      <div class="provider-list">
+        <span>Pragmatic Play</span>
+        <span>Evolution Gaming</span>
+        <span>NetEnt</span>
+        <span>Play'n GO</span>
+        <span>Amatic</span>
+        <span>Igrosoft</span>
+        <span>Endorphina</span>
+        <span>Quickspin</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="reviews-section">
+    <div class="container">
+      <h2 class="section-title">💬 Отзывы реальных игроков</h2>
+      <div class="review-card">
+        <strong>Андрей К.</strong>
+        <p>Отличное зеркало! Наконец-то нашел рабочий вход в Лаки Бир. Вывел 50к за 10 минут на карту Тинькофф.</p>
+      </div>
+      <div class="review-card">
+        <strong>Мария С.</strong>
+        <p>Нравится слот Anubis Wrath, часто дает бонуски. Интерфейс удобный, ничего не лагает.</p>
       </div>
     </div>
   </section>
@@ -604,6 +736,21 @@
 
       <h2>Мобильная версия и приложение</h2>
       <p>Наш сайт полностью адаптирован для мобильных устройств. Вы можете играть в любимые слоты прямо со своего смартфона или планшета без потери качества графики. Интерфейс автоматически подстраивается под размер экрана, обеспечивая максимальный комфорт во время игры. Скачивать дополнительное приложение не требуется — просто откройте зеркало в браузере.</p>
+
+      <h2>Обзор популярных игр в Лаки Бир</h2>
+      <p>В нашем казино представлены самые разнообразные игры:</p>
+      <ul>
+        <li><strong>Anubis Wrath:</strong> Слот с древнеегипетской тематикой и высокими множителями.</li>
+        <li><strong>Crazy Time:</strong> Захватывающее live-шоу с колесом фортуны и бонусными раундами.</li>
+        <li><strong>Mines:</strong> Логическая игра, где нужно открывать ячейки и избегать мин.</li>
+        <li><strong>Blackjack:</strong> Классическая карточная игра, где ваша цель — набрать 21 очко.</li>
+      </ul>
+
+      <h2>Стратегии игры и советы новичкам</h2>
+      <p>Чтобы повысить шансы на успех, рекомендуется начинать с демо-режима. Это позволит изучить механику слота без риска для бюджета. Также важно соблюдать банкролл-менеджмент и не ставить на кон более 5% от вашего баланса за один спин. В играх типа Mines лучше забирать выигрыш почаще, чем рисковать ради огромного множителя.</p>
+
+      <h2>Безопасность и ответственная игра</h2>
+      <p>Мы серьезно относимся к безопасности наших игроков. Все транзакции защищены современным SSL-шифрованием. Мы также поддерживаем принципы ответственной игры и предоставляем инструменты для самоограничения, если вы чувствуете, что игра начинает занимать слишком много времени.</p>
     </div>
   </section>
 
@@ -624,6 +771,11 @@
       <div class="faq-item">
         <div class="faq-question">Быстрые ли выплаты в этом казино?</div>
         <div class="faq-answer">Да, LuckyBear специализируется на моментальных выплатах на карты и криптокошельки в течение 5-15 минут.</div>
+      </div>
+
+      <div class="faq-item">
+        <div class="faq-question">Есть ли мобильное приложение?</div>
+        <div class="faq-answer">Скачивать приложение не нужно. Сайт отлично работает в любом мобильном браузере.</div>
       </div>
     </div>
   </section>
